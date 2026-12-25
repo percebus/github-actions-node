@@ -1,10 +1,13 @@
 # github-actions-node
 
-[![[C]ontinuous [I]ntegration](https://github.com/percebus/github-actions-node/actions/workflows/always.yml/badge.svg)](https://github.com/percebus/github-actions-node/actions/workflows/always.yml) [![Pull Request](https://github.com/percebus/github-actions-node/actions/workflows/pull_request.yml/badge.svg)](https://github.com/percebus/github-actions-node/actions/workflows/pull_request.yml)
-
 [`LICENSE`](./LICENSE)
 
 GitHub re-usable workflows &amp; actions
+
+- Pull Request
+  - [![Pull Request](https://github.com/percebus/github-actions-node/actions/workflows/pull_request.yml/badge.svg)](https://github.com/percebus/github-actions-node/actions/workflows/pull_request.yml)
+- any
+  - [![prettier](https://github.com/percebus/github-actions-node/actions/workflows/prettier-check.yml/badge.svg)](https://github.com/percebus/github-actions-node/actions/workflows/prettier-check.yml)
 
 ## GitHub
 

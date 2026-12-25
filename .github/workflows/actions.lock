@@ -3,7 +3,8 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
-    '.github/workflows/always.yml': []
+    '.github/workflows/github.yml': []
+    '.github/workflows/prettier-check.yml': []
     '.github/workflows/pull_request.yml': []
     '.github/workflows/test_actions__setup.yml':
         - 'actions/setup-node@v7'
@@ -18,12 +19,12 @@ dependencies:
         repo_id: 197814629
     'actions/setup-node@v7':
         ref: 'v7'
-        commit: 'sha1-949feb2413d6458794dcd2491c4babbbce0c15c1'
+        commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         owner_id: 44036562
         repo_id: 189476904
     'percebus/github-actions-common@main':
         ref: 'main'
-        commit: 'sha1-f11aa2511fe564f0aab6d5b1d3138c71ede62786'
+        commit: 'sha1-d5f6e6b0da1039b7f33794b0669f6bcf6543cb65'
         owner_id: 5483088
         repo_id: 909365451
         uses:
